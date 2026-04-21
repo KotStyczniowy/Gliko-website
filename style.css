@@ -1,0 +1,18 @@
+body {
+	background-color: #7b87ad;
+	color: #fff8ff;
+	font-family: sans-serif;
+}
+#content {
+	text-align: center;
+	font-size: xx-large;
+	width: 100%;
+}
+#content-story {
+	font-size: xx-large;
+	width: 100%;
+}
+ul {
+	display: inline-block;
+	text-align: left;
+}
